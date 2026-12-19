@@ -11666,3 +11666,49 @@ Scraping: BostonCentral Events (https://www.bostoncentral.com/events/races/)
 Total events in database: 110
 2026-12-18 13:40:41,300 [INFO] Scraper run complete.
 
+2026-12-19 12:57:50,972 [INFO] ============================================================
+2026-12-19 12:57:50,972 [INFO] Boston Marathon 2026 Event Scraper — 2026-12-19 12:57:50
+2026-12-19 12:57:50,972 [INFO] ============================================================
+2026-12-19 12:57:50,973 [INFO] Loaded 110 existing events
+2026-12-19 12:57:50,973 [INFO] 
+Scraping: BAA Marathon Weekend (https://www.baa.org/races/boston-marathon/bmweekend/)
+2026-12-19 12:57:51,257 [INFO]   → Found 0 new events
+2026-12-19 12:57:52,758 [INFO] 
+Scraping: Marathon Weekend .com (https://www.marathon-weekend.com/boston/2026)
+2026-12-19 12:57:52,925 [WARNING] Failed to fetch https://www.marathon-weekend.com/boston/2026: 429 Client Error: Too Many Requests for url: https://www.marathon-weekend.com/boston/2026
+2026-12-19 12:57:52,926 [INFO]   → Found 0 new events
+2026-12-19 12:57:54,426 [INFO] 
+Scraping: Heartbreak Hill RC (https://heartbreak.run/blogs/heartbeat/the-ultimate-boston-2026-guide)
+2026-12-19 12:57:55,361 [INFO]   → Found 0 new events
+2026-12-19 12:57:56,861 [INFO] 
+Scraping: Eventbrite - Marathon Sports (https://www.eventbrite.com/cc/whats-happening-in-boston-2026-4829945)
+2026-12-19 12:57:57,890 [INFO]   → Found 0 new events
+2026-12-19 12:57:59,391 [INFO] 
+Scraping: Tracksmith Events (https://www.tracksmith.com/events)
+2026-12-19 12:57:59,657 [INFO]   → Found 0 new events
+2026-12-19 12:58:01,157 [INFO] 
+Scraping: RunSignUp Boston Shakeout (https://runsignup.com/Race/MA/Boston/ZapposBostonMarathonShakeoutRun)
+2026-12-19 12:58:01,648 [INFO]   → Found 0 new events
+2026-12-19 12:58:03,148 [INFO] 
+Scraping: Boston Discovery Guide April (https://www.boston-discovery-guide.com/boston-event-calendar-april.html)
+2026-12-19 12:58:03,559 [INFO]   → Found 0 new events
+2026-12-19 12:58:05,059 [INFO] 
+Scraping: Meet Boston - Marathon Events (https://www.meetboston.com/events/festivals-and-annual-events/boston-marathon/)
+2026-12-19 12:58:05,802 [INFO]   → Found 0 new events
+2026-12-19 12:58:07,302 [INFO] 
+Scraping: Eventbrite Boston April 2026 (https://www.eventbrite.com/d/ma--boston/boston-marathon--2026/)
+2026-12-19 12:58:07,380 [WARNING] Failed to fetch https://www.eventbrite.com/d/ma--boston/boston-marathon--2026/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ma--boston/boston-marathon--2026/
+2026-12-19 12:58:07,381 [INFO]   → Found 0 new events
+2026-12-19 12:58:08,881 [INFO] 
+Scraping: RunGuides Boston 2026 (https://www.runguides.com/boston/runs)
+2026-12-19 12:58:09,270 [INFO]   → Found 0 new events
+2026-12-19 12:58:10,770 [INFO] 
+Scraping: BostonCentral Events (https://www.bostoncentral.com/events/races/)
+2026-12-19 12:58:10,955 [INFO]   → Found 0 new events
+2026-12-19 12:58:12,455 [INFO] 
+✓ No new events found. Database is up to date.
+2026-12-19 12:58:12,458 [INFO] Saved 110 events to /home/runner/work/boston-marathon-events/boston-marathon-events/data/events.json
+2026-12-19 12:58:12,458 [INFO] 
+Total events in database: 110
+2026-12-19 12:58:12,458 [INFO] Scraper run complete.
+
