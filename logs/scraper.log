@@ -12310,3 +12310,50 @@ Scraping: BostonCentral Events (https://www.bostoncentral.com/events/races/)
 Total events in database: 110
 2027-01-01 15:38:17,264 [INFO] Scraper run complete.
 
+2027-01-02 14:16:18,332 [INFO] ============================================================
+2027-01-02 14:16:18,332 [INFO] Boston Marathon 2026 Event Scraper — 2027-01-02 14:16:18
+2027-01-02 14:16:18,332 [INFO] ============================================================
+2027-01-02 14:16:18,333 [INFO] Loaded 110 existing events
+2027-01-02 14:16:18,333 [INFO] 
+Scraping: BAA Marathon Weekend (https://www.baa.org/races/boston-marathon/bmweekend/)
+2027-01-02 14:16:18,406 [INFO]   → Found 0 new events
+2027-01-02 14:16:19,906 [INFO] 
+Scraping: Marathon Weekend .com (https://www.marathon-weekend.com/boston/2026)
+2027-01-02 14:16:19,980 [WARNING] Failed to fetch https://www.marathon-weekend.com/boston/2026: 429 Client Error: Too Many Requests for url: https://www.marathon-weekend.com/boston/2026
+2027-01-02 14:16:19,981 [INFO]   → Found 0 new events
+2027-01-02 14:16:21,481 [INFO] 
+Scraping: Heartbreak Hill RC (https://heartbreak.run/blogs/heartbeat/the-ultimate-boston-2026-guide)
+2027-01-02 14:16:21,756 [INFO]   → Found 0 new events
+2027-01-02 14:16:23,256 [INFO] 
+Scraping: Eventbrite - Marathon Sports (https://www.eventbrite.com/cc/whats-happening-in-boston-2026-4829945)
+2027-01-02 14:16:23,984 [INFO]   → Found 0 new events
+2027-01-02 14:16:25,484 [INFO] 
+Scraping: Tracksmith Events (https://www.tracksmith.com/events)
+2027-01-02 14:16:25,543 [INFO]   → Found 0 new events
+2027-01-02 14:16:27,043 [INFO] 
+Scraping: RunSignUp Boston Shakeout (https://runsignup.com/Race/MA/Boston/ZapposBostonMarathonShakeoutRun)
+2027-01-02 14:16:27,139 [INFO]   → Found 0 new events
+2027-01-02 14:16:28,639 [INFO] 
+Scraping: Boston Discovery Guide April (https://www.boston-discovery-guide.com/boston-event-calendar-april.html)
+2027-01-02 14:16:43,678 [WARNING] Failed to fetch https://www.boston-discovery-guide.com/boston-event-calendar-april.html: HTTPSConnectionPool(host='www.boston-discovery-guide.com', port=443): Max retries exceeded with url: /boston-event-calendar-april.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boston-discovery-guide.com', port=443) at 0x7fc7af666350>, 'Connection to www.boston-discovery-guide.com timed out. (connect timeout=15)'))
+2027-01-02 14:16:43,678 [INFO]   → Found 0 new events
+2027-01-02 14:16:45,178 [INFO] 
+Scraping: Meet Boston - Marathon Events (https://www.meetboston.com/events/festivals-and-annual-events/boston-marathon/)
+2027-01-02 14:16:45,254 [WARNING] Failed to fetch https://www.meetboston.com/events/festivals-and-annual-events/boston-marathon/: 403 Client Error: Forbidden for url: https://www.meetboston.com/events/festivals-and-annual-events/boston-marathon/
+2027-01-02 14:16:45,255 [INFO]   → Found 0 new events
+2027-01-02 14:16:46,755 [INFO] 
+Scraping: Eventbrite Boston April 2026 (https://www.eventbrite.com/d/ma--boston/boston-marathon--2026/)
+2027-01-02 14:16:48,348 [INFO]   → Found 0 new events
+2027-01-02 14:16:49,848 [INFO] 
+Scraping: RunGuides Boston 2026 (https://www.runguides.com/boston/runs)
+2027-01-02 14:16:49,960 [INFO]   → Found 0 new events
+2027-01-02 14:16:51,461 [INFO] 
+Scraping: BostonCentral Events (https://www.bostoncentral.com/events/races/)
+2027-01-02 14:16:51,564 [INFO]   → Found 0 new events
+2027-01-02 14:16:53,065 [INFO] 
+✓ No new events found. Database is up to date.
+2027-01-02 14:16:53,067 [INFO] Saved 110 events to /home/runner/work/boston-marathon-events/boston-marathon-events/data/events.json
+2027-01-02 14:16:53,067 [INFO] 
+Total events in database: 110
+2027-01-02 14:16:53,067 [INFO] Scraper run complete.
+
